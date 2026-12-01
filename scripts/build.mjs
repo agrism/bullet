@@ -4,6 +4,7 @@
  * staging/production robots control, and sitemap.xml generation.
  */
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -241,6 +242,24 @@ function build() {
   }
 
   copyAssets(path.join(SRC_DIR, 'assets'), path.join(DIST_DIR, 'assets'));
+
+  // Append content hash query string to CSS/JS references for safe immutable caching
+  const assetHashes = {};
+  for (const dirName of ['css', 'js']) {
+    const dir = path.join(DIST_DIR, 'assets', dirName);
+    for (const f of walkFiles(dir)) {
+      const rel = '/assets/' + path.relative(path.join(DIST_DIR, 'assets'), f).split(path.sep).join('/');
+      assetHashes[rel] = crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex').slice(0, 8);
+    }
+  }
+  for (const htmlFile of walkFiles(DIST_DIR, '.html')) {
+    let html = fs.readFileSync(htmlFile, 'utf8');
+    html = html.replace(/(\/assets\/(?:css|js)\/[^"'?]+\.(?:css|js))(?=['"])/g, (m, assetPath) => {
+      return assetHashes[assetPath] ? `${assetPath}?v=${assetHashes[assetPath]}` : m;
+    });
+    fs.writeFileSync(htmlFile, html, 'utf8');
+  }
+
   writePlatformFiles(sitemapEntries);
 
   const elapsedMs = (performance.now() - t0).toFixed(1);

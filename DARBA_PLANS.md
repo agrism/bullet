@@ -188,11 +188,11 @@ Kontaktforma darbojas tajā pašā Cloudflare Pages bezmaksas plānā bez atsevi
 - [x] Uztaisīt sākumlapu (`index.html`) un vizuāli salīdzināt ar esošo `bullet.legal`.
 
 ### 4. fāze — Visu 29 lapu saturs un kontaktforma
-- [ ] Pārnest 8 galvenās lapas (ieskaitot `/kontakti/` un `/privatuma-politika/`).
-- [ ] Pārnest 6 darbības jomas (`/darbibas-jomas/...`).
-- [ ] Pārnest 9 juridiskos pakalpojumus (`/juridiskie-pakalpojumi/...`).
-- [ ] Pārnest 3 advokātu profilus (`/zverinati-advokati/...`) un 3 aktualitāšu rakstus.
-- [ ] Implementēt `contact.js` (validācija, `fetch('/api/contact')`, honeypot, Turnstile) un `functions/api/contact.js` (Turnstile verifikācija + Resend API sūtīšana).
+- [x] Pārnest 8 galvenās lapas (ieskaitot `/kontakti/` un `/privatuma-politika/`).
+- [x] Pārnest 6 darbības jomas (`/darbibas-jomas/...`).
+- [x] Pārnest 9 juridiskos pakalpojumus (`/juridiskie-pakalpojumi/...`).
+- [x] Pārnest 3 advokātu profilus (`/zverinati-advokati/...`) un 3 aktualitāšu rakstus.
+- [x] Implementēt `contact.js` (validācija, `fetch('/api/contact')`, honeypot, Turnstile) un `functions/api/contact.js` (Turnstile verifikācija + Resend API sūtīšana).
 
 ### 5. fāze — Cloudflare konfigurācija un ātrdarbības audits
 - [ ] Izveidot `_headers`, `_redirects` (`/privacy` -> `/privatuma-politika/` u.c.) un `robots.txt`.
