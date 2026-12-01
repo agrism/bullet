@@ -189,6 +189,7 @@ function build() {
   const site = JSON.parse(fs.readFileSync(path.join(SRC_DIR, 'data', 'site.json'), 'utf8'));
   const partials = loadPartials(path.join(SRC_DIR, 'partials'));
   const defaultLayout = fs.readFileSync(path.join(SRC_DIR, 'layouts', 'base.html'), 'utf8');
+  const inlineStyles = minifyCss(fs.readFileSync(path.join(SRC_DIR, 'assets', 'css', 'style.css'), 'utf8'));
 
   const pageFiles = walkFiles(path.join(SRC_DIR, 'pages'), '.html');
   const sitemapEntries = [];
@@ -219,6 +220,7 @@ function build() {
       bodyClass: meta.bodyClass || '',
       headerClass: meta.headerClass || '',
       headExtra: meta.headExtra || '',
+      inlineStyles,
       canonical,
       robotsMeta,
     };

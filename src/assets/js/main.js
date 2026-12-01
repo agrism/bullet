@@ -7,15 +7,28 @@
 
   if (header) {
     const forceScrolled = header.classList.contains('header--solid');
+    let ticking = false;
     const syncScroll = () => {
+      ticking = false;
       if (forceScrolled || window.scrollY > 20) {
         header.classList.add('scrolled');
       } else {
         header.classList.remove('scrolled');
       }
     };
-    syncScroll();
-    window.addEventListener('scroll', syncScroll, { passive: true });
+    const onScroll = () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(syncScroll);
+      }
+    };
+    if (!forceScrolled) {
+      window.addEventListener('scroll', onScroll, { passive: true });
+      // Check initial scroll position only after first frame without forcing layout on parse
+      requestAnimationFrame(() => {
+        if (window.scrollY > 20) header.classList.add('scrolled');
+      });
+    }
   }
 
   if (burger && header && menuWrap) {
