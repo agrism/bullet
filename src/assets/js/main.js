@@ -2,6 +2,7 @@
   const header = document.querySelector('.header');
   const burger = document.querySelector('.header__burger');
   const menuWrap = document.querySelector('.header__main');
+  const burgerDrawer = document.querySelector('.header__main-burger');
   const nav = document.getElementById('main-nav');
 
   if (header) {
@@ -22,6 +23,7 @@
       const isOpen = header.classList.toggle('open');
       burger.classList.toggle('open', isOpen);
       menuWrap.classList.toggle('open', isOpen);
+      burgerDrawer?.classList.toggle('open', isOpen);
       burger.setAttribute('aria-expanded', String(isOpen));
       document.body.style.overflow = isOpen ? 'hidden' : '';
     });
