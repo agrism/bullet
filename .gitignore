@@ -1,0 +1,13 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+
+# Build output & local raw assets
+dist/
+raw-assets/
+
+# Dependencies & local Wrangler state
+node_modules/
+.wrangler/
+.dev.vars
+*.log

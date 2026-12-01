@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="lv-LV">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  {{robotsMeta}}
+  <link rel="canonical" href="{{canonical}}">
+  <meta property="og:locale" content="lv_LV">
+  <meta property="og:type" content="{{ogType}}">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{canonical}}">
+  <meta property="og:site_name" content="{{site.brandName}}">
+  {{headExtra}}
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body class="{{bodyClass}}">
+  {{> header}}
+  <main id="main-content">
+    {{content}}
+  </main>
+  {{> footer}}
+  {{> cookie-banner}}
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "bullet-legal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static HTML site for ZAB BULLET hosted on Cloudflare Pages",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:staging": "SITE_URL=https://bullet.kilograms.lv IS_STAGING=true node scripts/build.mjs",
+    "build:prod": "SITE_URL=https://bullet.legal IS_STAGING=false node scripts/build.mjs",
+    "preview": "python3 -m http.server 8080 -d dist",
+    "preview:cf": "npx wrangler pages dev dist",
+    "optimize:images": "bash scripts/optimize-images.sh"
+  }
+}

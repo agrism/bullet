@@ -1,0 +1,24 @@
+{
+  "brandName": "Advokātu birojs BULLET",
+  "legalName": "Zvērinātu advokātu birojs \"BULLET\", SIA",
+  "regNo": "50203377471",
+  "email": "welcome@bullet.legal",
+  "phone": "+371 27 484 000",
+  "phoneHref": "tel:+37127484000",
+  "sosPhone": "+371 2776 7373",
+  "sosPhoneHref": "tel:+37127767373",
+  "workHours": "P. – Pk.: 8:00–18:00",
+  "offices": [
+    {
+      "city": "Rīga",
+      "address": "Brīvības iela 43, Rīga, LV-1010, Latvija",
+      "shortAddress": "Brīvības iela 43, LV-1010"
+    },
+    {
+      "city": "Jelgava",
+      "address": "Atmodas iela 19, Jelgava, LV-3007, Latvija",
+      "shortAddress": "Atmodas iela 19, LV-3007"
+    }
+  ],
+  "gtmId": "GTM-WLX8SJKL"
+}
