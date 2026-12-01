@@ -34,7 +34,9 @@ jobs:
 
       - name: Verify build artifacts
         run: |
+          node scripts/check-site.mjs
           test -f dist/index.html
+          test -f dist/404.html
           test -f dist/sitemap.xml
           test -f dist/robots.txt
           test -f dist/_headers

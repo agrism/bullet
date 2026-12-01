@@ -1,3 +1,18 @@
 # 301 Redirects for legacy / broken paths
 /privacy /privatuma-politika/ 301
 /privacy/ /privatuma-politika/ 301
+/contacts /kontakti/ 301
+/contacts/ /kontakti/ 301
+/sectors /darbibas-jomas/ 301
+/sectors/ /darbibas-jomas/ 301
+/services /juridiskie-pakalpojumi/ 301
+/services/ /juridiskie-pakalpojumi/ 301
+/our-team /zverinati-advokati/ 301
+/our-team/ /zverinati-advokati/ 301
+/members /zverinati-advokati/ 301
+/members/ /zverinati-advokati/ 301
+/areas /darbibas-jomas/ 301
+/areas/ /darbibas-jomas/ 301
+/testimonials /par-mums/ 301
+/testimonials/ /par-mums/ 301
+/testimonials/* /par-mums/ 301

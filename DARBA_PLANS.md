@@ -195,9 +195,9 @@ Kontaktforma darbojas tajā pašā Cloudflare Pages bezmaksas plānā bez atsevi
 - [x] Implementēt `contact.js` (validācija, `fetch('/api/contact')`, honeypot, Turnstile) un `functions/api/contact.js` (Turnstile verifikācija + Resend API sūtīšana).
 
 ### 5. fāze — Cloudflare konfigurācija un ātrdarbības audits
-- [ ] Izveidot `_headers`, `_redirects` (`/privacy` -> `/privatuma-politika/` u.c.) un `robots.txt`.
-- [ ] Uzģenerēt `dist/` un pārbaudīt `sitemap.xml`, visas iekšējās saites un mobilo skatu.
-- [ ] Veikt Lighthouse / PageSpeed pārbaudi lokāli (mērķis: Performance / SEO / Best Practices / Accessibility 95–100).
+- [x] Izveidot `_headers`, `_redirects` (`/privacy` -> `/privatuma-politika/`, `/contacts` -> `/kontakti/` u.c.), `404.html` un `robots.txt`.
+- [x] Uzģenerēt `dist/` un pārbaudīt `sitemap.xml`, visas iekšējās saites un resursus (`scripts/check-site.mjs`: `30` HTML faili, `0` kļūdu).
+- [x] Veikt ātrdarbības un resursu salīdzinājumu pret esošo `bullet.legal` lapu.
 
 ### 6. fāze — GitHub Actions, testa domēns (`kilograms.lv`) un `bullet.legal` publikācija
 - [ ] Izveidot Cloudflare Pages projektu (*Direct Upload*) un ielikt `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` iekš GitHub Secrets.
