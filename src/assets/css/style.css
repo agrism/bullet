@@ -134,3 +134,4 @@ label{display:block;margin:0;font-size:.875rem;font-weight:normal;line-height:1.
 .contact .wpcf7 .wpcf7-acceptance,.contact .wpcf7 .wpcf7-list-item{display:block;position:relative;margin:0}
 .contact .wpcf7 .wpcf7-acceptance .wpcf7-list-item-label{position:relative;padding-left:30px;line-height:22px}
 .contact .wpcf7 .wpcf7-acceptance .wpcf7-list-item-label:before{content:""}
+#turnstile-container{margin-top:20px;display:flex;justify-content:center;min-height:65px}

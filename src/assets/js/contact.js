@@ -1,6 +1,6 @@
 (() => {
   const FORM_ENDPOINT = '/api/contact';
-  const TURNSTILE_SITE_KEY = ''; // Set Turnstile site key here once created in Cloudflare
+  const TURNSTILE_SITE_KEY = '0x4AAAAAAGbcRvI2-AMCY3W_';
 
   const form = document.getElementById('contact-form');
   if (!form) return;

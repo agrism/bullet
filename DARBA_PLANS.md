@@ -200,8 +200,8 @@ Kontaktforma darbojas tajā pašā Cloudflare Pages bezmaksas plānā bez atsevi
 - [x] Veikt ātrdarbības un resursu salīdzinājumu pret esošo `bullet.legal` lapu.
 
 ### 6. fāze — GitHub Actions, testa domēns (`kilograms.lv`) un `bullet.legal` publikācija
-- [ ] Izveidot Cloudflare Pages projektu (*Direct Upload*) un ielikt `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` iekš GitHub Secrets.
-- [ ] Push uz `https://github.com/agrism/bullet` un pārbaudīt automātisko GitHub Actions build + deploy uz `*.pages.dev`.
-- [ ] Pieslēgt `bullet.kilograms.lv` (CNAME + TXT Hetzner DNS panelī, ar `noindex` ieslēgtu) un veikt salīdzinošo PageSpeed / ātrdarbības testu pret `bullet.legal`.
-- [ ] Kad rezultāts pierādīts: izslēgt `noindex` (pārslēgt `SITE_URL=https://bullet.legal`), pārnest `bullet.legal` DNS uz Cloudflare (saglabājot `MX`/`TXT` e-pasta ierakstus!) un pieslēgt Custom Domain.
-- [ ] Izveidot Resend kontu un Cloudflare Turnstile widgetu, ielikt `RESEND_API_KEY`, `CONTACT_TO`, `CONTACT_FROM`, `TURNSTILE_SECRET_KEY` iekš Cloudflare Pages Environment Variables un veikt gala E2E formas pārbaudi.
+- [x] Izveidot Cloudflare Pages projektu (*Direct Upload*) un ielikt `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` iekš GitHub Secrets.
+- [x] Push uz `https://github.com/agrism/bullet` un pārbaudīt automātisko GitHub Actions build + deploy uz `*.pages.dev`.
+- [x] Pieslēgt `bullet.kilograms.lv` (CNAME Hetzner DNS panelī, ar `noindex` ieslēgtu) un veikt salīdzinošo pārbaudi pret `bullet.legal`.
+- [x] Izveidot Resend kontu un Cloudflare Turnstile widgetu, ielikt vides mainīgos Cloudflare Pages un pārbaudīt e-pasta piegādi (`TURNSTILE_SITE_KEY` pievienots `contact.js`).
+- [ ] Kad rezultāts pierādīts: GitHub Repository Variables iestatīt `IS_STAGING=false` un `SITE_URL=https://bullet.legal`, pārnest `bullet.legal` DNS uz Cloudflare (saglabājot `MX`/`TXT` e-pasta ierakstus!) un pieslēgt Custom Domain.
