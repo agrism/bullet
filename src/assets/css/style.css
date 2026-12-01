@@ -135,3 +135,6 @@ label{display:block;margin:0;font-size:.875rem;font-weight:normal;line-height:1.
 .contact .wpcf7 .wpcf7-acceptance .wpcf7-list-item-label{position:relative;padding-left:30px;line-height:22px}
 .contact .wpcf7 .wpcf7-acceptance .wpcf7-list-item-label:before{content:""}
 #turnstile-container{margin-top:20px;display:flex;justify-content:center;min-height:65px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.services-home__block-link,.areas__block-link,.news__block-link,.cookie-banner__text a,.contact .wpcf7 .wpcf7-acceptance .wpcf7-list-item-label a{color:#c24100}
+.services-home__block-link:hover,.areas__block-link:hover,.news__block-link:hover,.cookie-banner__text a:hover{color:#242166}
