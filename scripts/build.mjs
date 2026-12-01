@@ -216,6 +216,7 @@ function build() {
       description: meta.description || '',
       ogType: meta.ogType || 'website',
       bodyClass: meta.bodyClass || '',
+      headerClass: meta.headerClass || '',
       headExtra: meta.headExtra || '',
       canonical,
       robotsMeta,

@@ -182,10 +182,10 @@ Kontaktforma darbojas tajā pašā Cloudflare Pages bezmaksas plānā bez atsevi
 - [x] Lejupielādēt pašmitinātos `Inter` `.woff2` fontus uz `src/assets/fonts/`.
 
 ### 3. fāze — Bāzes dizains (`1:1`) un sākumlapa
-- [ ] Izveidot vieglu, strukturētu CSS (`src/assets/css/style.css`) pēc esošā `bullet.legal` izskata (`#242166`, `#ff6211`, `#edf2ff`, tipogrāfija, tīkls, kartītes, header, footer).
-- [ ] Izveidot kopējos komponentus (`header.html`, `footer.html`, `cta.html`, `cookie-banner.html`).
-- [ ] Uzrakstīt vieglu `vanilla JS` (`main.js` mobilajai izvēlnei un karuselim; `consent.js` sīkdatnēm).
-- [ ] Uztaisīt sākumlapu (`index.html`) un vizuāli salīdzināt ar esošo `bullet.legal`.
+- [x] Izveidot vieglu, strukturētu CSS (`src/assets/css/style.css`) pēc esošā `bullet.legal` izskata (`#242166`, `#ff6211`, `#edf2ff`, tipogrāfija, tīkls, kartītes, header, footer).
+- [x] Izveidot kopējos komponentus (`header.html`, `footer.html`, `cta.html`, `cookie-banner.html`).
+- [x] Uzrakstīt vieglu `vanilla JS` (`main.js` mobilajai izvēlnei un scroll galvenei; `consent.js` sīkdatnēm).
+- [x] Uztaisīt sākumlapu (`index.html`) un vizuāli salīdzināt ar esošo `bullet.legal`.
 
 ### 4. fāze — Visu 29 lapu saturs un kontaktforma
 - [ ] Pārnest 8 galvenās lapas (ieskaitot `/kontakti/` un `/privatuma-politika/`).

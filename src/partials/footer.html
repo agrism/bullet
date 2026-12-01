@@ -1,10 +1,59 @@
-<footer class="site-footer">
-  <div class="container">
-    <p>{{site.legalName}} · Reģ. Nr. {{site.regNo}}</p>
-    <p>
-      <a href="{{site.phoneHref}}">{{site.phone}}</a> ·
-      <a href="mailto:{{site.email}}">{{site.email}}</a> ·
-      <a href="/privatuma-politika/">Privātuma politika</a>
-    </p>
+<footer class="footer">
+  <div class="footer__container container">
+    <div class="footer__top">
+      <div class="footer__info">
+        <img alt="Advokātu birojs BULLET" class="footer__logo" src="/assets/img/svg/Layer_1-1.svg" width="136" height="32" loading="lazy">
+        <p class="footer__text">{{site.legalName}}</p>
+        <a class="footer__email footer__contact" href="mailto:{{site.email}}">{{site.email}}</a>
+        <a class="footer__phone footer__contact" href="{{site.phoneHref}}">{{site.phone}}</a>
+      </div>
+      <div class="footer__menus">
+        <div class="footer__menu">
+          <h5 class="footer__menu-title">Juridiskie pakalpojumi</h5>
+          <ul class="menu">
+            <li><a href="/juridiskie-pakalpojumi/aizstaviba-kriminalprocesa/">Aizstāvība kriminālprocesā</a></li>
+            <li><a href="/juridiskie-pakalpojumi/maksatnespejas-process/">Maksātnespējas process</a></li>
+            <li><a href="/juridiskie-pakalpojumi/komercstridu-risinasana/">Komercstrīdu risināšana</a></li>
+            <li><a href="/juridiskie-pakalpojumi/reiderisma-noversana/">Reiderisma novēršana</a></li>
+            <li><a href="/juridiskie-pakalpojumi/darijumu-vadiba/">Darījumu vadība</a></li>
+            <li><a href="/juridiskie-pakalpojumi/juridisko-dokumentu-sagatavosana/">Juridisko dokumentu sagatavošana</a></li>
+            <li><a href="/juridiskie-pakalpojumi/krizes-vadiba/">Krīzes vadība</a></li>
+            <li><a href="/juridiskie-pakalpojumi/imigracijas-jautajumu-risinasana/">Imigrācijas jautājumu risināšana</a></li>
+            <li><a href="/juridiskie-pakalpojumi/juridiska-palidziba-un-konsultacijas/">Juridiskā palīdzība un konsultācijas</a></li>
+          </ul>
+        </div>
+        <div class="footer__menu">
+          <h5 class="footer__menu-title">Darbības jomas</h5>
+          <ul class="menu">
+            <li><a href="/darbibas-jomas/komerctiesibas/">Komerctiesības</a></li>
+            <li><a href="/darbibas-jomas/maksatnespeja/">Maksātnespēja</a></li>
+            <li><a href="/darbibas-jomas/tiesvediba/">Tiesvedība</a></li>
+            <li><a href="/darbibas-jomas/nekustamais-ipasums/">Nekustamais īpašums</a></li>
+            <li><a href="/darbibas-jomas/imigracija/">Imigrācija</a></li>
+          </ul>
+        </div>
+        <div class="footer__menu">
+          <h5 class="footer__menu-title">Advokāti</h5>
+          <ul class="menu">
+            <li><a href="/zverinati-advokati/karlis-zunde/">Kārlis Zunde</a></li>
+            <li><a href="/zverinati-advokati/maris-bertmanis/">Māris Bertmanis</a></li>
+            <li><a href="/zverinati-advokati/uldis-lapins/">Uldis Lapiņš</a></li>
+          </ul>
+        </div>
+        <div class="footer__menu">
+          <h5 class="footer__menu-title">Par Mums</h5>
+          <ul class="menu">
+            <li><a href="/aktualitates/">Aktualitātes</a></li>
+            <li><a href="/par-mums/">Par mums</a></li>
+            <li><a href="/kontakti/">Kontakti</a></li>
+            <li><a href="/privatuma-politika/">Privātuma politika</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__copy-left"><p>© 2026 Zvērinātu advokātu birojs “BULLET”, SIA</p></div>
+      <div class="footer__copy-right"><p>Reģ. Nr. {{site.regNo}}</p></div>
+    </div>
   </div>
 </footer>

@@ -1,14 +1,47 @@
-<header class="site-header">
-  <div class="container header-inner">
-    <a class="brand" href="/">{{site.brandName}}</a>
-    <nav class="main-nav" aria-label="Galvenā navigācija">
-      <a href="/darbibas-jomas/">Darbības jomas</a>
-      <a href="/juridiskie-pakalpojumi/">Juridiskie pakalpojumi</a>
-      <a href="/zverinati-advokati/">Advokāti</a>
-      <a href="/par-mums/">Par mums</a>
-      <a href="/aktualitates/">Aktualitātes</a>
-      <a href="/kontakti/">Kontakti</a>
-    </nav>
-    <a class="sos-link" href="{{site.sosPhoneHref}}">24/7 SOS: {{site.sosPhone}}</a>
+<header class="header {{headerClass}}">
+  <div class="header__container container">
+    <div class="header__wrapper">
+      <a class="header__logo" href="/" aria-label="Advokātu birojs BULLET — sākums">
+        <img alt="Advokātu birojs BULLET" class="logo" src="/assets/img/svg/bullet_wordmark_blue-1.svg" width="136" height="32">
+        <img alt="Advokātu birojs BULLET" class="logo_dark" src="/assets/img/svg/Logo-Container.svg" width="136" height="32">
+      </a>
+      <div class="header__main">
+        <div class="header__main-burger">
+          <ul class="header__menu" id="main-nav">
+            <li class="menu-item"><a href="/">Sākums</a></li>
+            <li class="menu-item menu-item-has-children">
+              <a href="/darbibas-jomas/">Darbības jomas</a>
+              <ul class="sub-menu">
+                <li class="menu-item"><a href="/darbibas-jomas/kriminalprocess/">Kriminālprocess</a></li>
+                <li class="menu-item"><a href="/darbibas-jomas/komerctiesibas/">Komerctiesības</a></li>
+                <li class="menu-item"><a href="/darbibas-jomas/tiesvediba/">Tiesvedība</a></li>
+                <li class="menu-item"><a href="/darbibas-jomas/maksatnespeja/">Maksātnespēja</a></li>
+                <li class="menu-item"><a href="/darbibas-jomas/imigracija/">Imigrācija</a></li>
+                <li class="menu-item"><a href="/darbibas-jomas/nekustamais-ipasums/">Nekustamais īpašums</a></li>
+              </ul>
+            </li>
+            <li class="menu-item menu-item-has-children">
+              <a href="/juridiskie-pakalpojumi/">Juridiskie pakalpojumi</a>
+              <ul class="sub-menu">
+                <li class="menu-item"><a href="/juridiskie-pakalpojumi/aizstaviba-kriminalprocesa/">Aizstāvība kriminālprocesā</a></li>
+                <li class="menu-item"><a href="/juridiskie-pakalpojumi/maksatnespejas-process/">Maksātnespējas process</a></li>
+                <li class="menu-item"><a href="/juridiskie-pakalpojumi/komercstridu-risinasana/">Komercstrīdu risināšana</a></li>
+                <li class="menu-item"><a href="/juridiskie-pakalpojumi/imigracijas-jautajumu-risinasana/">Imigrācijas jautājumu risināšana</a></li>
+                <li class="menu-item"><a href="/juridiskie-pakalpojumi/krizes-vadiba/">Krīzes vadība</a></li>
+                <li class="menu-item"><a href="/juridiskie-pakalpojumi/darijumu-vadiba/">Darījumu vadība</a></li>
+                <li class="menu-item"><a href="/juridiskie-pakalpojumi/juridisko-dokumentu-sagatavosana/">Juridisko dokumentu sagatavošana</a></li>
+                <li class="menu-item"><a href="/juridiskie-pakalpojumi/juridiska-palidziba-un-konsultacijas/">Juridiskā palīdzība un konsultācijas</a></li>
+                <li class="menu-item"><a href="/juridiskie-pakalpojumi/reiderisma-noversana/">Reiderisma novēršana</a></li>
+              </ul>
+            </li>
+            <li class="menu-item"><a href="/zverinati-advokati/">Advokāti</a></li>
+            <li class="menu-item"><a href="/par-mums/">Par mums</a></li>
+            <li class="menu-item"><a href="/aktualitates/">Aktualitātes</a></li>
+            <li class="menu-item"><a href="/kontakti/">Kontakti</a></li>
+          </ul>
+        </div>
+      </div>
+      <button type="button" class="header__burger" aria-label="Atvērt izvēlni" aria-expanded="false"><span></span></button>
+    </div>
   </div>
 </header>

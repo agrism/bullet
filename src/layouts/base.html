@@ -7,21 +7,33 @@
   <meta name="description" content="{{description}}">
   {{robotsMeta}}
   <link rel="canonical" href="{{canonical}}">
+  <link rel="icon" href="/assets/img/favicons/cropped-bullet_symbol_blue-32x32.png" sizes="32x32">
+  <link rel="icon" href="/assets/img/favicons/cropped-bullet_symbol_blue-192x192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/img/favicons/cropped-bullet_symbol_blue-180x180.png">
+  <link rel="preload" href="/assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-var-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
   <meta property="og:locale" content="lv_LV">
   <meta property="og:type" content="{{ogType}}">
   <meta property="og:title" content="{{title}}">
   <meta property="og:description" content="{{description}}">
   <meta property="og:url" content="{{canonical}}">
   <meta property="og:site_name" content="{{site.brandName}}">
+  <meta property="og:image" content="{{siteUrl}}/assets/img/photos/advokatu-birojs-bullet-1-1280w.webp">
+  <meta name="twitter:card" content="summary_large_image">
   {{headExtra}}
+  <link rel="stylesheet" href="/assets/css/fonts.css">
   <link rel="stylesheet" href="/assets/css/style.css">
+  <script defer src="/assets/js/main.js"></script>
+  <script defer src="/assets/js/consent.js"></script>
 </head>
 <body class="{{bodyClass}}">
-  {{> header}}
-  <main id="main-content">
-    {{content}}
-  </main>
-  {{> footer}}
+  <div class="page-wrapper">
+    {{> header}}
+    <main id="main-content">
+      {{content}}
+    </main>
+    {{> footer}}
+  </div>
   {{> cookie-banner}}
 </body>
 </html>
