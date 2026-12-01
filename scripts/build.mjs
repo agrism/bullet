@@ -15,7 +15,8 @@ const DIST_DIR = path.join(ROOT_DIR, 'dist');
 
 const IS_STAGING = process.env.IS_STAGING !== 'false';
 const DEFAULT_URL = IS_STAGING ? 'https://bullet.kilograms.lv' : 'https://bullet.legal';
-const SITE_URL = (process.env.SITE_URL || DEFAULT_URL).replace(/\/+$/, '');
+const RAW_SITE_URL = (process.env.SITE_URL || DEFAULT_URL).trim().replace(/\/+$/, '');
+const SITE_URL = /^https?:\/\//i.test(RAW_SITE_URL) ? RAW_SITE_URL : `https://${RAW_SITE_URL}`;
 const BUILD_DATE = new Date().toISOString().split('T')[0];
 
 function ensureDir(dirPath) {

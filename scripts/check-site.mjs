@@ -69,6 +69,12 @@ for (const file of htmlFiles) {
     }
   }
 
+  for (const m of html.matchAll(/<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']+)["']/gi)) {
+    if (!/^https?:\/\//i.test(m[1])) {
+      errors.push(`${relFile}: canonical URL must be absolute ("${m[1]}")`);
+    }
+  }
+
   for (const m of html.matchAll(/(?:href|src)=["'](\/[^"']*)["']/g)) {
     if (m[1].startsWith('//')) continue;
     if (!targetExists(m[1], redirects)) {
