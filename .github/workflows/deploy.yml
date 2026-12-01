@@ -28,7 +28,7 @@ jobs:
 
       - name: Build static site
         env:
-          IS_STAGING: ${{ vars.IS_STAGING || 'true' }}
+          IS_STAGING: ${{ vars.IS_STAGING || 'false' }}
           SITE_URL: ${{ vars.SITE_URL || 'https://bullet.kilograms.lv' }}
         run: node scripts/build.mjs
 
