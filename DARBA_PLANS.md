@@ -177,9 +177,9 @@ Kontaktforma darbojas tajā pašā Cloudflare Pages bezmaksas plānā bez atsevi
 - [x] Sagatavot `.github/workflows/deploy.yml` (GitHub Actions: `build` + `wrangler pages deploy dist`).
 
 ### 2. fāze — Resursu lejupielāde un optimizācija
-- [ ] Lejupielādēt visus attēlus, SVG logotipus/ikonas un faviconus no esošās `bullet.legal` lapas uz `raw-assets/`.
-- [ ] Palaist `optimize-images.sh` — saražot `AVIF` + `WebP` variantus iekš `src/assets/img/`.
-- [ ] Lejupielādēt pašmitinātos `Inter` `.woff2` fontus uz `src/assets/fonts/`.
+- [x] Lejupielādēt visus attēlus, SVG logotipus/ikonas un faviconus no esošās `bullet.legal` lapas uz `raw-assets/`.
+- [x] Palaist `optimize-images.sh` — saražot `AVIF` + `WebP` variantus iekš `src/assets/img/`.
+- [x] Lejupielādēt pašmitinātos `Inter` `.woff2` fontus uz `src/assets/fonts/`.
 
 ### 3. fāze — Bāzes dizains (`1:1`) un sākumlapa
 - [ ] Izveidot vieglu, strukturētu CSS (`src/assets/css/style.css`) pēc esošā `bullet.legal` izskata (`#242166`, `#ff6211`, `#edf2ff`, tipogrāfija, tīkls, kartītes, header, footer).

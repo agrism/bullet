@@ -80,7 +80,7 @@ while IFS= read -r -d '' src_file; do
     avif_out="$target_subdir/${clean_base}-${w}w.avif"
 
     cwebp -q 82 -mt -quiet "$tmp_resized" -o "$webp_out"
-    avifenc -q 62 -s 6 --jobs all "$tmp_resized" "$avif_out" >/dev/null 2>&1
+    avifenc --min 20 --max 32 -s 6 --jobs all "$tmp_resized" "$avif_out" >/dev/null
 
     total_out=$((total_out + $(stat -f%z "$webp_out") + $(stat -f%z "$avif_out")))
   done
@@ -90,7 +90,7 @@ while IFS= read -r -d '' src_file; do
     webp_out="$target_subdir/${clean_base}-${orig_width}w.webp"
     avif_out="$target_subdir/${clean_base}-${orig_width}w.avif"
     cwebp -q 82 -mt -quiet "$src_file" -o "$webp_out"
-    avifenc -q 62 -s 6 --jobs all "$src_file" "$avif_out" >/dev/null 2>&1
+    avifenc --min 20 --max 32 -s 6 --jobs all "$src_file" "$avif_out" >/dev/null
     total_out=$((total_out + $(stat -f%z "$webp_out") + $(stat -f%z "$avif_out")))
   fi
 
